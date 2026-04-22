@@ -1,0 +1,21 @@
+{
+  "name": "Zenith Productivity",
+  "short_name": "Zenith",
+  "description": "Tu centro de control personal premium",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FDFDFD",
+  "theme_color": "#121212",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/zenith-logo/192/192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://picsum.photos/seed/zenith-logo/512/512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
